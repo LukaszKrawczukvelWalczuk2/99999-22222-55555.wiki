@@ -12,6 +12,7 @@ We chosen the MVC approach, Django framework...
 # Test scenario
 ### Test 1
 * aaaa
+
 **TEST PASS**
 
 ### Test 2
